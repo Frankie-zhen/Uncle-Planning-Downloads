@@ -2,14 +2,9 @@
 
 用于个人备件需求预测、库存规划与采购申请。应用和数据库在本机运行，首次启动即可免费试用 30 天，无需注册或输入授权码。
 
-## 下载 1.0.0
+## 下载状态
 
-| 电脑 | 下载 | 解压后打开 |
-| --- | --- | --- |
-| Windows 64 位（Intel / AMD） | [Windows x64](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/download/v1.0.0/UnclePlanning-Windows-x64.zip) | `UnclePlanning.exe` |
-| Mac（Apple 芯片） | [macOS ARM64](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/download/v1.0.0/UnclePlanning-macOS-arm64.zip) | `UnclePlanning` |
-
-请使用上表中的 ZIP 包。GitHub 自动提供的 Source code 压缩包只含本页说明与版权文件。可用 [SHA-256 校验文件](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/download/v1.0.0/SHA256SUMS.txt) 核对下载内容。
+公开下载已于 2026 年 12 月 15 日停止。以下说明供已下载软件的用户参考。
 
 软件未经发行商数字签名或 Apple 公证。系统可能提示来源未知或阻止运行。请核实来源并遵循所在单位的软件使用规定。
 
