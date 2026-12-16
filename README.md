@@ -2,9 +2,22 @@
 
 用于个人备件需求预测、库存规划与采购申请。应用和数据库在本机运行，首次启动即可免费试用 30 天，无需注册或输入授权码。
 
-## 下载状态
+## 下载 1.0.1
 
-公开下载已于 2026 年 12 月 15 日停止。以下说明供已下载软件的用户参考。
+| 系统 | 下载 | 解压后启动 |
+| --- | --- | --- |
+| Windows 64 位（Intel / AMD） | [Windows x64](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/download/v1.0.1/UnclePlanning-Windows-x64.zip) | `UnclePlanning.exe` |
+| Mac（Apple 芯片） | [macOS ARM64](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/download/v1.0.1/UnclePlanning-macOS-arm64.zip) | `UnclePlanning` |
+
+[SHA-256 校验文件](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/download/v1.0.1/SHA256SUMS.txt) · [发行说明](https://github.com/Frankie-zhen/Uncle-Planning-Downloads/releases/tag/v1.0.1)
+
+### 1.0.1 更新内容
+
+- 新增「配置 → 订单类型配置」。需求查询显示自定义名称，按原始编码筛选。「全部」保留汇总查询。配置保存在当前浏览器中。
+- 全网 AFR 计算结合装机和订单设备记录，区分待核对数据与零用料。仅在订单中发现的漏登设备，其台年只计入全网口径。
+- 预测计算页更名为「全局预测」，移除旧定时预测的预设入口，保留手动计算、参数设置和版本记录。
+
+升级前请先导出数据备份，退出旧版后将新版完整解压到新目录。同一系统用户下沿用原数据和授权，更新不会重置 30 天试用期。请保留原有数据目录。
 
 软件未经发行商数字签名或 Apple 公证。系统可能提示来源未知或阻止运行。请核实来源并遵循所在单位的软件使用规定。
 
